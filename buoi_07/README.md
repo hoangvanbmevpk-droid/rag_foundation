@@ -1,5 +1,5 @@
 # RAG Pipeline - Buổi 07 (Semantic Index & Retrieval)
-
+<img width="1100" height="908" alt="output bai 7" src="https://github.com/user-attachments/assets/43017188-32dc-43d0-8385-407ad3402a3c" />
 ## 1. Mục tiêu
 Dự án này xây dựng một hệ thống RAG (Retrieval-Augmented Generation) hoàn chỉnh bao gồm các thành phần: sinh vector nhúng (Embedding), lưu trữ (Vector Database - ChromaDB), truy xuất (Retrieval) và tạo câu trả lời (Generation) có trích dẫn nguồn bằng mô hình LLM.
 
