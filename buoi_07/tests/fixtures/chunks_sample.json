@@ -1,0 +1,42 @@
+[
+  {
+    "chunk_id": "doc1_hierarchical_1",
+    "strategy": "hierarchical",
+    "source": "doc1.pdf",
+    "page_start": 1,
+    "page_end": 2,
+    "text": "Nội dung mô phỏng phần 1."
+  },
+  {
+    "chunk_id": "doc1_hierarchical_2",
+    "strategy": "hierarchical",
+    "source": "doc1.pdf",
+    "page_start": 2,
+    "page_end": 2,
+    "text": "Nội dung mô phỏng phần 2."
+  },
+  {
+    "chunk_id": "doc1_hierarchical_3",
+    "strategy": "hierarchical",
+    "source": "doc1.pdf",
+    "page_start": 3,
+    "page_end": 4,
+    "text": "Nội dung mô phỏng phần 3."
+  },
+  {
+    "chunk_id": "doc1_semantic_1",
+    "strategy": "semantic",
+    "source": "doc1.pdf",
+    "page_start": 1,
+    "page_end": 1,
+    "text": "Nội dung ngữ nghĩa 1."
+  },
+  {
+    "chunk_id": "doc1_fixed_1",
+    "strategy": "fixed-size",
+    "source": "doc1.pdf",
+    "page_start": 2,
+    "page_end": 3,
+    "text": "Nội dung chia kích thước cố định 1."
+  }
+]
